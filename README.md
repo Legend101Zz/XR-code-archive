@@ -8,3 +8,7 @@
 
 ### 2023-09-21
 - Unify the write path so the message is written once and read by everyone.
+
+### 2023-09-24
+- Audit the build step so the reported count matches the count actually performed.
+- Refactor the file watcher so the reported count matches the count actually performed.
