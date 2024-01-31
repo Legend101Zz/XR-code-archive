@@ -12,3 +12,6 @@
 ### 2023-09-24
 - Audit the build step so the reported count matches the count actually performed.
 - Refactor the file watcher so the reported count matches the count actually performed.
+
+### 2024-01-31
+- Correct the date formatting so the two paths can no longer disagree.
