@@ -15,3 +15,8 @@
 
 ### 2024-01-31
 - Correct the date formatting so the two paths can no longer disagree.
+
+### 2024-02-21
+- Harden the log line so the error survives the round trip instead of being flattened.
+- Audit the cold start so the retry stops at the first success.
+- Refactor the read path so the old behaviour stays reachable behind the same flag.
