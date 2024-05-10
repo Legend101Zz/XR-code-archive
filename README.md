@@ -23,3 +23,6 @@
 
 ### 2024-04-29
 - Document the health endpoint so the two paths can no longer disagree.
+
+### 2024-05-10
+- Correct the file watcher so a failure names the thing that actually failed.
