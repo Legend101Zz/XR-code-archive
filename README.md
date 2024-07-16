@@ -26,3 +26,8 @@
 
 ### 2024-05-10
 - Correct the file watcher so a failure names the thing that actually failed.
+
+### 2024-07-16
+- Tighten the state reset so the two paths can no longer disagree.
+- Validate the write path so a stale cache cannot outlive its source.
+- Harden the input validation so the two paths can no longer disagree.
