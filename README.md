@@ -31,3 +31,8 @@
 - Tighten the state reset so the two paths can no longer disagree.
 - Validate the write path so a stale cache cannot outlive its source.
 - Harden the input validation so the two paths can no longer disagree.
+
+### 2024-08-12
+- Land the test fixture so the slow path is only taken when it is needed.
+- Extract the timing guard so the message is written once and read by everyone.
+- Fix the config loader so the same input no longer produces two different results.
