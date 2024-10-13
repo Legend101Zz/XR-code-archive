@@ -36,3 +36,6 @@
 - Land the test fixture so the slow path is only taken when it is needed.
 - Extract the timing guard so the message is written once and read by everyone.
 - Fix the config loader so the same input no longer produces two different results.
+
+### 2024-10-13
+- Split the test fixture so a failure names the thing that actually failed.
