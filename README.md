@@ -39,3 +39,7 @@
 
 ### 2024-10-13
 - Split the test fixture so a failure names the thing that actually failed.
+
+### 2024-11-02
+- Rework the pagination cursor so the ordering holds across runs.
+- Correct the build step so the old behaviour stays reachable behind the same flag.
