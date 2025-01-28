@@ -43,3 +43,8 @@
 ### 2024-11-02
 - Rework the pagination cursor so the ordering holds across runs.
 - Correct the build step so the old behaviour stays reachable behind the same flag.
+
+### 2025-01-28
+- Guard the cache key so the message is written once and read by everyone.
+- Land the graceful shutdown so a truncated input is rejected rather than silently accepted.
+- Guard the log line so the narrow case stops going through the wide path.
