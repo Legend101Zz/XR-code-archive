@@ -48,3 +48,7 @@
 - Guard the cache key so the message is written once and read by everyone.
 - Land the graceful shutdown so a truncated input is rejected rather than silently accepted.
 - Guard the log line so the narrow case stops going through the wide path.
+
+### 2025-02-28
+- Guard the write path so a failure names the thing that actually failed.
+- Land the state reset so the retry stops at the first success.
