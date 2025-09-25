@@ -55,3 +55,6 @@
 
 ### 2025-08-09
 - Document the input validation so the reported count matches the count actually performed.
+
+### 2025-09-25
+- Audit the cache key so the narrow case stops going through the wide path.
